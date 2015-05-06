@@ -1,6 +1,6 @@
-API Clients   | Docs
-------------- | -------------
-Node.js       | Content Cell
-PHP           | Content Cell
-Python        | Content Cell
-Ruby          | Content Cell
+API Clients        | 
+------------------ |
+[Node.js](/Node.js)|
+[PHP](/PHP)        |
+[Python](/Python)  |
+[Ruby](/Ruby)      |
