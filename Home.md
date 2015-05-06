@@ -1,4 +1,4 @@
-API Clients   | eh
+API Clients   | Docs
 ------------- | -------------
 Node.js       | Content Cell
 PHP           | Content Cell
