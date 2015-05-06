@@ -1,6 +1,6 @@
-API Clients                | 
--------------------------- |
-[Node.js API docs](Node.js)|
-[PHP API docs](PHP)        |
-[Python API docs](Python)  |
-[Ruby API docs](Ruby)      |
+API Docs          | 
+----------------- |
+[Node.js](Node.js)|
+[PHP](PHP)        |
+[Python](Python)  |
+[Ruby](Ruby)      |
