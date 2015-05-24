@@ -10,9 +10,11 @@ The following arguments are required:
  * __customer_id__: Customer identifier - an identifier that can 1:1 match to the user in your own systems.
  * __api_key__: API key from Aboardly's panel
  * __api_secret__: API secret from Aboardly's panel
+ * __data.email__: Customer email - required
+ * __data.email__: Data about customer like first_name, last_name, email (required)
 
 ```bash
-$ curl http://www.aboardly.com/api/v1/customers/:customer_id -X PUT -u api_key:api_secret -d email=bar@bar.com -d random_param=awesome
+$ curl http://beta.aboardly.com/api/v1/customers/:customer_id -X PUT -u api_key:api_secret -d email=bar@bar.com -d name=John
 ```
 
 ### Events api
